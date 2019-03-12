@@ -14,3 +14,7 @@ Les liens de ce document sont les diverses sources pour le projet BestFace.
 
 * [forum scientifique avec proposition de solution](https://www.researchgate.net/post/Method_to_select_best_face_images_for_face_recognition)
 * [Reconnaissance d'expressions faciales](https://medium.com/datadriveninvestor/real-time-facial-expression-recognition-f860dacfeb6a)
+
+## Python
+
+* [Producer Consumer pattern implementation](https://www.agiliq.com/blog/2013/10/producer-consumer-problem-in-python/)
